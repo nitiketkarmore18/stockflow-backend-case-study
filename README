@@ -1,0 +1,33 @@
+StockFlow – Backend Engineering Intern Case Study
+
+Candidate Name: Nitiket Karmore  
+Role: Backend Engineering Intern  
+
+Overview
+
+This repository contains my solution to the StockFlow backend case study.
+The goal was to analyze existing backend code, design a scalable database schema,
+and implement a low-stock alert API while documenting assumptions and trade-offs.
+
+I focused on production reliability, clarity of design, and real-world business constraints.
+
+---
+
+Repository Structure
+
+- `part-1-code-review/` – Code review, issues, impacts, and fixes
+- `part-2-database-design/` – Database schema design and missing requirements
+- `part-3-api-implementation/` – Low-stock alerts API implementation
+- `requirements.txt` – Dependencies
+
+---
+
+Assumptions
+- Recent sales means activity within the last 30 days
+- SKU is globally unique
+- Products can exist in multiple warehouses
+- Inventory thresholds vary by product type
+
+All assumptions are documented inside respective sections.
+
+
